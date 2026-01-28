@@ -1,0 +1,12 @@
+name: project_eurobarometer_QA33
+title: project_eurobarometer_QA33
+username: eurobarometer-prevention-of-abuse-against-older-people
+account: eurobarometer-prevention-of-abuse-against-older-people
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 16504977
+bundleId: 11491806
+url: https://eurobarometer-prevention-of-abuse-against-older-people.shinyapps.io/project_eurobarometer_QA33/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
